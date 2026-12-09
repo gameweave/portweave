@@ -105,7 +105,7 @@ yarn add -D portweave
 
 Portweave is a dev dependency. Invoke it with `npx portweave …` or from a `package.json` script — there is no global install and no `portweave init`.
 
-**Node version.** `engines` declares `^24.13.0`, i.e. `>=24.13.0 <25.0.0`. That is the supported and CI-exercised configuration. pnpm and npm only _warn_ on an engine mismatch by default, so a project pinning an older Node (a `.nvmrc` of `20`, say) will install Portweave without complaint — worth checking if a wrapped script behaves oddly.
+**Node version.** `engines` declares `^24.13.0 || ^26.13.0`: the Node 24 and Node 26 LTS lines (26.13.0 is the first Node 26 LTS release). Both are supported and CI-exercised; Portweave itself is developed on the Node 24 pin in `.nvmrc`. pnpm and npm only _warn_ on an engine mismatch by default, so a project pinning an older Node (a `.nvmrc` of `20`, say) will install Portweave without complaint — worth checking if a wrapped script behaves oddly.
 
 **Supported platforms:** macOS and Linux, both exercised by CI on every change. Windows is not supported at this time.
 
