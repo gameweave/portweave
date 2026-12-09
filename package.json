@@ -1,6 +1,6 @@
 {
   "name": "portweave",
-  "version": "0.8.2",
+  "version": "0.8.3",
   "description": "Zero-thought, conflict-free local-dev port allocation across projects and git worktrees.",
   "license": "MIT",
   "author": "Gameweave",
@@ -104,7 +104,7 @@
     "yaml": "^2.9.0"
   },
   "engines": {
-    "node": "^24.13.0",
+    "node": "^24.13.0 || ^26.13.0",
     "npm": ">=11.0.0"
   }
 }
